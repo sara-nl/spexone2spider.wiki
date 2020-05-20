@@ -1,0 +1,13 @@
+# SPEXone2spider quick start
+
+Welcome to the spexone2spider wiki! In this wiki we collect tips and tricks to support the development of SPEXone processing framework on the Spider platform.
+
+## Index
+
+* [Intel compiler](#intel-compiler) <br>
+* [Job description](#job-description) <br>
+* [Shared storage processing (CephFS)](#cephfs) <br>
+* [Remote storage processing (dCache)](#dcache) <br>
+* [Jobs logistics](#jobs-logistics) <br>
+* [Event handling](#event-handling) <br>
+* [Data retrieval](#data-retrieval) <br>
