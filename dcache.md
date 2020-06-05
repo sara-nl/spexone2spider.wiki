@@ -20,7 +20,7 @@ NOTE: you may be asked for a browser certificate, just select cancel and you wil
 
 ### Create a macaroon
 
-... /bash
+``` /bash
 get-macaroon \ 
     --url https://webdav.grid.surfsara.nl:2880/pnfs/grid.sara.nl/data/spexone/disk/ \
     --duration P7D \ 
@@ -28,7 +28,7 @@ get-macaroon \
     --user spexone-klutz \ 
     --permissions DOWNLOAD,UPLOAD,DELETE,MANAGE,LIST,READ_METADATA,UPDATE_METADATA \
     --output rclone spexone
-...
+```
 
 more information on macaroons [here](http://doc.grid.surfsara.nl/en/latest/Pages/Advanced/storage_clients/webdav.html?highlight=macaroons#sharing-data-with-macaroons)
 
