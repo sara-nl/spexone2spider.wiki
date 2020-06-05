@@ -64,7 +64,7 @@ ADA is a wrapper of tools created by SURFsara to simplify your interactions with
 ### Check your access to the system
 
 `./SpiderScripts/ada/ada --tokenfile spexone.conf --whoami`
-
+``` json
 {
   "status": "AUTHENTICATED",
   "uid": 51539,
@@ -75,7 +75,7 @@ ADA is a wrapper of tools created by SURFsara to simplify your interactions with
   "rootDirectory": "/pnfs/grid.sara.nl/data/spexone/disk",
   "homeDirectory": "/"
 }
-
+```
 ### Create a directory on dCache
 
 `./SpiderScripts/ada/ada --tokenfile spexone.conf --mkdir [DIRECTORY]`
