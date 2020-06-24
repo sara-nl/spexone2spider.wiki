@@ -2,7 +2,7 @@
 
 ## Using GCC9 
 
-On Spider we have multiple GCC versions. The gcc 4.8 will still be the default compiler in the system, but the user will be able to enable the full toolchain for gcc 9 with the following command:
+On Spider we have multiple GCC versions. The gcc 4.8 will still be the default compiler in the system, but you can switch to version gcc 9 with the following command:
 
 ```sh
 scl enable devtoolset-9 bash
