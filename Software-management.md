@@ -18,4 +18,13 @@ On Spider we provide access to the Intel compiler. We have installed Intel Paral
 . /opt/intel/parallel_studio_xe_2019/bin/psxevars.sh intel64
 ```
 
+## OpenMPI, netcdf and hdf5 
 
+We have installed the default rpm packages. The available libraries can be found as:
+
+```sh
+rpm -qa | grep netcdf
+rpm -ql netcdf-4.3.3.1-5.el7.x86_64
+```
+
+For any other libraries not included in the default installation please contact our support team.
