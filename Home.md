@@ -4,7 +4,7 @@ Welcome to the spexone2spider wiki! In this wiki we collect tips and tricks to s
 
 ## Index
 
-* [Software management](https://github.com/sara-nl/spexone2spider/wiki/Intel-Compiler) <br>
+* [Software management](https://github.com/sara-nl/spexone2spider/wiki/Software-management) <br>
 * [Job description](#job-description) <br>
 * [Shared storage processing (CephFS)](#cephfs) <br>
 * [Remote storage processing (dCache)](https://github.com/sara-nl/spexone2spider/wiki/dCache) <br>
