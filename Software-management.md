@@ -23,7 +23,9 @@ On Spider we provide access to the Intel compiler. We have installed Intel Paral
 We have installed the default rpm packages. The available libraries can be found as:
 
 ```sh
+#rpm -qa | grep [package], e.g.
 rpm -qa | grep netcdf
+#rpm -ql [package version], e.g.
 rpm -ql netcdf-4.3.3.1-5.el7.x86_64
 ```
 
