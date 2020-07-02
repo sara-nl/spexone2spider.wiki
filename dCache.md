@@ -2,6 +2,17 @@
 
 dCache is a powerful data storage platform used for many data intensive projects, that can be interfaced with in a number of ways. Our ADA (Advanced dCache API) interface is based on the dCache API and the webdav protocol to access and process your data on dCache from any platform and with various authentication methods.
 
+## Example usage
+
+### Generic workflow on Spider
+
+![Spider_ADA_example_simple](https://user-images.githubusercontent.com/12894031/86337875-f5c62d80-bc51-11ea-87cd-142881ea3289.png)
+
+### Automated workflow on Spider
+
+![Spider_ADA_example_automated](https://user-images.githubusercontent.com/12894031/86337814-e2b35d80-bc51-11ea-865d-7da677bf7987.png)
+
+
 ## Browser
 
 ### View repository in browser
