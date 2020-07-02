@@ -1,6 +1,6 @@
 # dCache Overview
 
-dCache is a powerful data storage platform used for many grid computing projects, that can be interfaced with in a number of ways
+dCache is a powerful data storage platform used for many data intensive projects, that can be interfaced with in a number of ways. Our ADA (Advanced dCache API) interface is based on the dCache API and the webdav protocol to access and process your data on dCache from any platform and with various authentication methods.
 
 ## Browser
 
@@ -14,7 +14,7 @@ NOTE: you may be asked for a browser certificate, just select cancel and you wil
 
 ## rClone / webdav
 
-**rclone** is a webdav client that supports up to 4 parallel streams of data, and is downloaded onto the spider platform by default. 
+**rclone** is a webdav client that supports by default 4 parallel streams of data, and is installed on the spider platform. 
 
 **macaroons** are a token based authentication method supported by dCache. Macaroons can be used to give access to dCache data in a very granular way. This enables data managers autonomously share their data in dCache without having to reach out to SURFsara to request access. 
 
@@ -30,22 +30,17 @@ get-macaroon \
     --output rclone spexone
 ```
 
-more information on macaroons [here](http://doc.grid.surfsara.nl/en/latest/Pages/Advanced/storage_clients/webdav.html?highlight=macaroons#sharing-data-with-macaroons)
 
 ### Share macaroons
 
-The config file generated in the step above can be shared with project members and collaborators for them to access their data.
+The config file generated in the step above can be shared with project members and collaborators for them to access their data. The holder of this config file can operate on the dCache project data directly and thus, the config file should be shared with the project team in a non-public space, for example user's home directories, or the 'Shared' or 'Data' project space directories on Spider.
 
-`scp spexone.conf [destination]`
+`cp spexone.conf /project/spexone/Data/`
 
 ### Write data to dCache
 
 `rclone --config=spexone.conf copy ./[SOURCE]/ spexone:[DESTINATION] -P`
 
-
-### View your directory in dCache
-
-`rclone --config=spexone.conf ls spexone:/`
 
 ### Copy data from dCache
 
@@ -54,16 +49,11 @@ The config file generated in the step above can be shared with project members a
 
 ## Ada
 
-ADA is a wrapper of tools created by SURFsara to simplify your interactions with dCache. Rclone can support uploading and downloading data but as a heirarchical storage system that automatically archives data to tape dCache requires staging data before it is possible to read and write. It is also important to check the location of your data on dCache whether is it stored on Disk or has been moved to tape. Ada wraps all of this functionality into one clean package saving you the hassle of having to download and troubleshoot multiple packages and dependancies
-
-### Download Ada package
-
-`git clone https://github.com/sara-nl/SpiderScripts.git`
-
+ADA is a wrapper of tools created by SURFsara to simplify your interactions with dCache. Rclone can support uploading and downloading data but other operations such as listing or deleting files and directories can be performed directly on the dCache API. ADA wraps all of this functionality into one clean package saving you the hassle of having to download and troubleshoot multiple packages and dependencies. ADA is installed on Spider
 
 ### Check your access to the system
 
-`./SpiderScripts/ada/ada --tokenfile spexone.conf --whoami`
+`ada --tokenfile spexone.conf --whoami`
 ``` json
 {
   "status": "AUTHENTICATED",
@@ -76,21 +66,21 @@ ADA is a wrapper of tools created by SURFsara to simplify your interactions with
   "homeDirectory": "/"
 }
 ```
+
 ### Create a directory on dCache
 
-`./SpiderScripts/ada/ada --tokenfile spexone.conf --mkdir [DIRECTORY]`
+`ada --tokenfile spexone.conf --mkdir [DIRECTORY]`
 
 
 ### Move files on dCache
 
-`./SpiderScripts/ada/ada --tokenfile spexone.conf --mv [SOURCE] [DESTINATION]`
+`ada --tokenfile spexone.conf --mv [SOURCE] [DESTINATION]`
 
 ### List files on dCache
 
-`./SpiderScripts/ada/ada --tokenfile spexone.conf --longlist [DIRECTORY]`
-
+`/ada --tokenfile spexone.conf --longlist [DIRECTORY]`
 
 ### Recursively remove folders 
 
-`./SpiderScripts/ada/ada --tokenfile spexone.conf --delete [DIRECTORY] --recursive --force`
+`ada --tokenfile spexone.conf --delete [DIRECTORY] --recursive --force`
 
