@@ -48,14 +48,23 @@ The config file generated in the step above can be shared with project members a
 
 `cp spexone.conf /project/spexone/Data/`
 
-### Write data to dCache
-
-`rclone --config=spexone.conf copy ./[SOURCE]/ spexone:[DESTINATION] -P`
-
 
 ### Copy data from dCache
 
 `rclone --config=spexone.conf copy spexone:/[SOURCE] ./[DESTINATION] -P`
+
+Example, copy an existing test folder to Spider
+
+`rclone --config=spexone.conf copy spexone:/surf-tests/ ./surf-tests/ -P`
+
+
+### Write data to dCache
+
+`rclone --config=spexone.conf copy ./[SOURCE]/ spexone:[DESTINATION] -P`
+
+Example:
+
+`rclone --config=spexone.conf copy ./surf-tests/ spexone:/surf-tests-new/ -P`
 
 
 ## Ada
