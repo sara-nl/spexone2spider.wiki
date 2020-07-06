@@ -5,9 +5,8 @@
 On Spider we have multiple GCC versions. The gcc 4.8 will still be the default compiler in the system, but you can switch to version gcc 9 with the following command:
 
 ```sh
-scl enable devtoolset-9 bash
+source scl_source devtoolset-9
 export PATH="/opt/rh/devtoolset-9/root/usr/bin:${PATH}"
-
 ``` 
 
 ## Using the Intel compiler 
@@ -27,6 +26,12 @@ We have installed the default rpm packages. The available libraries can be found
 rpm -qa | grep netcdf
 #rpm -ql [package version], e.g.
 rpm -ql netcdf-4.3.3.1-5.el7.x86_64
+```
+
+To enable `mpirun` command add the following line in your script or bashrc:
+
+```sh
+export PATH=$PATH:/usr/lib64/openmpi/bin/
 ```
 
 For any other libraries not included in the default installation please contact our support team.
