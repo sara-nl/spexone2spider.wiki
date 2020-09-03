@@ -38,7 +38,8 @@ get-macaroon \
     --chroot \ 
     --user spexone-klutz \ 
     --permissions DOWNLOAD,UPLOAD,DELETE,MANAGE,LIST,READ_METADATA,UPDATE_METADATA \
-    --output rclone spexone
+    --ip '0.0.0.0/0' #totally open example \
+    --output rclone spexone 
 ```
 
 
