@@ -34,4 +34,18 @@ To enable `mpirun` command add the following line in your script or bashrc:
 export PATH=$PATH:/usr/lib64/openmpi/bin/
 ```
 
+#virtual environments with Python
+
+To install and use non-standard system libraries while using python you can create a virtual environment in you software / home folders. The software and home folders in the user spaces are available on each worker node, so they will also be available as configured in your jobs.
+
+Virtual ennvironment example:
+
+```sh
+virtualenv -p python2 ~/python2_env
+source ~/python2_env/bin/activate
+pip install matplotlib
+python 
+>>>import matplotlib
+```
+
 For any other libraries not included in the default installation please contact our support team.
