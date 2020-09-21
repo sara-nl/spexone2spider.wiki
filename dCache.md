@@ -21,7 +21,7 @@ dCache storage can be viewed both through the Ada tools or through your browser 
 
 NOTE: you may be asked for a browser certificate, just select cancel and you will be asked for your credentials
 
-`https://webdav.grid.surfsara.nl:2880/pnfs/grid.sara.nl/data/spexone/disk/ `
+`https://webdav-secure.grid.surfsara.nl/pnfs/grid.sara.nl/data/spexone/disk/ `
 
 ## rClone / webdav
 
