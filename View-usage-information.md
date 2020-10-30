@@ -50,16 +50,16 @@ As there is only a tape allocation, the allocation is totally in the spexone dir
 ``` bash
 # reminder generate a token
 get-macaroon \
-  --url https://webdav.grid.surfsara.nl:2880/pnfs/grid.sara.nl/data/spexone/disk/ \
-  --user spexone-klutz \
+  --url [webdav-url]/[filepath] \
+  --user spexone-[username] \
   --permissions DOWNLOAD,UPLOAD,DELETE,MANAGE,LIST,READ_METADATA,UPDATE_METADATA \
   --duration P7D \
-  --output rclone spexone_token \
-  --ip '0.0.0.0/0' \
+  --output rclone [token-name] \
+  --ip [ctrld-ip-range] #optional \
   --chroot
 
 #get total for any folder
-rclone --config=spexone_token.conf size spexone_token:/
+rclone --config=[token-name].conf size [token-name]:/
 ```
 
 ## Disclaimer
