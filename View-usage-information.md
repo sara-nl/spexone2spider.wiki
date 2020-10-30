@@ -46,7 +46,7 @@ getfattr -d -m ceph.dir.rbytes /home/spexone-[USER]
 
 ## Grid or external storage
 
-As there is only a tape allocation, the allocation is totally in the spexone directory below. Conveniently rclone provides a command to query object number and size
+As there is only a disk allocation, the allocation is totally in the spexone directory below. Conveniently rclone provides a command to query object number and size
 ``` bash
 # reminder generate a token
 get-macaroon \
