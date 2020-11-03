@@ -8,7 +8,7 @@ Welcome to the spexone2spider wiki! In this wiki we collect tips and tricks to s
 * [Job description](#job-description) <br>
 * [Shared storage processing (CephFS)](#cephfs) <br>
 * [Remote storage processing (dCache)](https://github.com/sara-nl/spexone2spider/wiki/dCache) <br>
-* [View usage information (dCache)](https://github.com/sara-nl/spexone2spider/wiki/view-usage-information)
+* [View usage information](https://github.com/sara-nl/spexone2spider/wiki/view-usage-information)
 * [Jobs logistics](#jobs-logistics) <br>
 * [Event handling](#event-handling) <br>
 * [Data retrieval](#data-retrieval) <br>
