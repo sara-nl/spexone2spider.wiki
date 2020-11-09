@@ -2,10 +2,10 @@
 
 ## Core Hours
 
-### sacct overview
+### sacct / report overview
 
-sacct is a slurm tool that allows users to query their usage from the slurm database. The sacct tools are documented here:
-https://slurm.schedmd.com/sacct.html
+sacct and sreport are slurm tools that allows users to query their usage from the slurm database. The sacct tools are documented [here](https://slurm.schedmd.com/sacct.html) and sreport [here](https://slurm.schedmd.com/sreport.html)
+
 
 These slurm queries result in a users total usage for a user. The sum of Raw CPU times / 3600 gives total core usage for the defined period. `-d Produces delimited results for easier exporting / reporting`
 
