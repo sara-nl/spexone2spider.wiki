@@ -38,10 +38,10 @@ Please note that this will show your current usage, not the max, or average for 
 
 ```bash
 # Project
-getfattr -d -m ceph.dir.rbytes /project/spexone/
+getfattr --name=ceph.dir.rbytes --absolute-names /project/spexone/
 
 # Home
-getfattr -d -m ceph.dir.rbytes /home/spexone-[USER]
+getfattr --name=ceph.dir.rbytes --absolute-names /home/spexone-[USER]
 ```
 
 ## Grid or external storage
