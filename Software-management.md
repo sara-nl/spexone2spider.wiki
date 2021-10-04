@@ -2,12 +2,7 @@
 
 ## Using GCC9 
 
-On Spider we have multiple GCC versions. The gcc 4.8 will still be the default compiler in the system, but you can switch to version gcc 9 with the following command:
-
-```sh
-source scl_source devtoolset-9
-export PATH="/opt/rh/devtoolset-9/root/usr/bin:${PATH}"
-``` 
+On Spider we have multiple GCC versions. GCC 8.4.1 is the default compiler. For another compiler version please reach out to us at SURF.
 
 ## Using the Intel compiler 
 
